@@ -21,7 +21,7 @@
 		}
 	};
 
-	outputs = { self, nixpkgs, home-manager, nix-darwin }: {
+	outputs = { self, nixpkgs, home-manager, nix-darwin, ... }: {
 		darwinConfigurations = {
 			"MasayukiSakainoMacBook-Air" = nix-darwin.lib.darwinSystem {
 				# NOTE: Avoid `builtins.currentSystem` here; flake evaluation is pure by default.
