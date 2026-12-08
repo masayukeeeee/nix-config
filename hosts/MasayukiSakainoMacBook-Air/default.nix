@@ -1,4 +1,4 @@
-{ self, ... }: {
+{ self, pkgs, ... }: {
   imports = [
     ./darwin.nix
   ];
@@ -18,4 +18,8 @@
       self.inputs.rex.packages.aarch64-darwin.rex
     ];
   };
+
+  environment.systemPackages = [
+    (pkgs.callPackage ../../packages/rex-app.nix { })
+  ];
 }
