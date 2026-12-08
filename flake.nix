@@ -15,6 +15,10 @@
 			url = "github:LnL7/nix-darwin";
 			inputs.nixpkgs.follows = "nixpkgs";
 		};
+
+		rex = {
+			url = "https://pkgs.superlogical.com/rex/nix/stable.tar.gz";
+		}
 	};
 
 	outputs = { self, nixpkgs, home-manager, nix-darwin }: {

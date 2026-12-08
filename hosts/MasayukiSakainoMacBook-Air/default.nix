@@ -10,4 +10,9 @@
   home-manager.extraSpecialArgs = { inherit self; };
 
   home-manager.users.masayukisakai = import ../../users/masayukisakai/home.nix;
+
+  # install rex
+  home-manager.users.masayukisakai.home.packages = [
+      self.inputs.rex.packages.aarch64-darwin.rex
+  ];
 }
