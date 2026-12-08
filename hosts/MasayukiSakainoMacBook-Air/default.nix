@@ -22,4 +22,9 @@
   environment.systemPackages = [
     (pkgs.callPackage ../../packages/rex-app.nix { })
   ];
+
+  nixpkgs.config.allowUnfreePredicate = pkg:
+  builtins.elem (pkgs.lib.getName pkg) [
+    "rex-app"
+  ];
 }
