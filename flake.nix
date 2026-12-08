@@ -18,7 +18,7 @@
 
 		rex = {
 			url = "https://pkgs.superlogical.com/rex/nix/stable.tar.gz";
-		}
+		};
 	};
 
 	outputs = { self, nixpkgs, home-manager, nix-darwin, ... }: {

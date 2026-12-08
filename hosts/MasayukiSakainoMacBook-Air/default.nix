@@ -9,10 +9,13 @@
   home-manager.backupFileExtension = "backup";
   home-manager.extraSpecialArgs = { inherit self; };
 
-  home-manager.users.masayukisakai = import ../../users/masayukisakai/home.nix;
+  home-manager.users.masayukisakai = {
+    imports = [
+      ../../users/masayukisakai/home.nix
+    ];
 
-  # install rex
-  home-manager.users.masayukisakai.home.packages = [
+    home.packages = [
       self.inputs.rex.packages.aarch64-darwin.rex
-  ];
+    ];
+  };
 }
